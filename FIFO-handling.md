@@ -13,7 +13,7 @@ Every line must start with a valid command, <b>followed by one space character</
 
 &nbsp;
 
-## FIFO Commands
+## FIFO commands
 
 `PS` - PS stands for Program Service name and it allows to broadcast a 'title' for the station that is displayed on every receiver with RDS support (that's the most basic feature). Its length can be up to 8 characters. This is how you can set it in MicroRDS via fifo
 ```
