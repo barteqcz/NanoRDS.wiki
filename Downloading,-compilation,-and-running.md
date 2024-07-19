@@ -1,4 +1,4 @@
-### Dependencies
+## Dependencies
 on Debian-based distros, run `sudo apt install libao-dev libsamplerate0-dev` <br>
 on Arch-based distros, run `sudo pacman -S libao libsamplerate` <br>
 on Fedora, run `sudo dnf install libao-devel libsamplerate-devel` <br>
